@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Read Booking</title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <table>
+      <tr>
+        <th>ID</th>
+        <th>Email</th>
+        <th>Num of Tickets</th>
+      </tr>
+      <tr>
+        <td>
+          <%= booking._id %>
+        </td>
+        <td>
+          <%= booking.email %>
+        </td>
+        <td>
+          <%= booking.numTickets %>
+        </td>
+      </tr>
+    </table>
+    <form class="container" action="/booking/delete/<%= booking._id %>" method="POST">
+      <button type="submit">Delete</button>
+    </form>
+  </body>
+</html>
